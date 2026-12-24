@@ -1,0 +1,12 @@
+{
+    "player_abilities_forestwalk": {
+        "English": "Mosswise"
+    },
+    "tooltip_ability_forestwalk": {
+        "English": "All units move through forests as easily as through fields."
+    },
+    "technology_names_spiritualism": {
+        "English": "Sylvan Life",
+        "Russian": "Жизнь в лесу"
+    }
+}

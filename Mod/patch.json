@@ -1,0 +1,22 @@
+{
+    "techData": {
+        "spiritualism": {
+            "abilityUnlocks": [
+                "+forestwalk"
+            ]
+		}
+    },
+    "improvementData": {
+        "growforest": {
+            "cost": 3,
+			"improvementAbilities": [
+				"+freelance"
+			]
+		}
+    },
+    "playerAbility": {
+        "forestwalk": {
+            "idx": -1
+        }
+    }
+}
