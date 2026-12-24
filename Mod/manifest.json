@@ -1,6 +1,7 @@
 {
 	"id": "spiritualismrework",
 	"name": "Spiritualism Rework",
-	"version": "1.0.0",
+	"description": "This mod improves Spiritualism tech. Now it unlocks a Mosswise ability, which makes so you can pass throgh forest as easily as through fields. You can also now grow forest outside of your borders and cheaper.",
+	"version": "1.0.1",
 	"authors": ["JohnKlipi"]
 }
